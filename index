@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+<title>Portfolio Project</title>
+</head>
+
+<body>
+
+<header class="header">
+    <a class="logo">Studio.</a>
+
+    <nav>
+        <a href="#">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Our Branding</h1>
+
+        <p>
+            Identity, website, typography,
+            creative direction.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="project">
+
+    <aside class="project-info">
+
+        <div>
+            <span>Client</span>
+            <p>Your Studio</p>
+        </div>
+
+        <div>
+            <span>Services</span>
+            <p>Brand Identity</p>
+            <p>Website</p>
+        </div>
+
+        <div>
+            <span>Year</span>
+            <p>2026</p>
+        </div>
+
+    </aside>
+
+
+    <article class="project-content">
+
+        <img src="images/hero.jpg">
+
+        <div class="text-block">
+
+            <h2>
+                Building a visual system
+                that grows with the brand.
+            </h2>
+
+            <p>
+                Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit...
+            </p>
+
+        </div>
+
+        <div class="image-grid">
+
+            <img src="images/1.jpg">
+            <img src="images/2.jpg">
+
+        </div>
+
+        <img src="images/3.jpg">
+
+        <div class="text-block">
+
+            <h2>Typography</h2>
+
+            <p>
+                Clean typography paired with
+                expressive imagery.
+            </p>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 Studio.</p>
+
+</footer>
+
+</body>
+</html>
